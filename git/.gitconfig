@@ -15,7 +15,7 @@
 	diffstat = diff --stat -r
 	new = !sh -c 'git log $1@{1}...$1{0} "$@"'
 	cm = "!f() { git commit -m \"$*\"; }; f"
-	po = !git push origin \"$(git symbolic-ref --short HEAD)\"
+	po = !git push -u origin \"$(git symbolic-ref --short HEAD)\"
 
 [commit]
 	gpgsign = true
