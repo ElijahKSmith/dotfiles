@@ -3,6 +3,7 @@ brew "colima", restart_service: :changed
 brew "docker"
 brew "docker-compose"
 brew "gh"
+brew "git"
 brew "gnupg"
 brew "go"
 brew "lazydocker"
