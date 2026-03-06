@@ -1,0 +1,23 @@
+[user]
+	name = Elijah Smith
+	email = <EMAIL-HERE>
+	signingkey = <SIGNING-KEY-HERE>
+[color]
+	ui = auto
+[core]
+	fileMode = false
+[alias]
+	newb = checkout -b
+	undo = reset --soft HEAD^
+	llog = log --date=local
+	lg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative
+	changes = diff --name-status -r
+	diffstat = diff --stat -r
+	new = !sh -c 'git log $1@{1}...$1{0} "$@"'
+	cm = "!f() { git commit -m \"$*\"; }; f"
+	po = !git push origin \"$(git symbolic-ref --short HEAD)\"
+
+[commit]
+	gpgsign = true
+[tag]
+	gpgSign = true
