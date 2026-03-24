@@ -2,6 +2,7 @@ brew "azure-cli"
 brew "colima", restart_service: :changed
 brew "docker"
 brew "docker-compose"
+brew "fd"
 brew "gh"
 brew "git"
 brew "gnupg"
